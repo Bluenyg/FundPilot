@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 600" fill="none">
+  <defs>
+    <linearGradient id="bgD" x1="0" y1="0" x2="1120" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fffaf2"/>
+      <stop offset="50%" stop-color="#f7fbff"/>
+      <stop offset="100%" stop-color="#f0f9f5"/>
+    </linearGradient>
+    <linearGradient id="bBlue" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0%" stop-color="#79ddff"/><stop offset="100%" stop-color="#3781ff"/></linearGradient>
+    <linearGradient id="bGold" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0%" stop-color="#ffda82"/><stop offset="100%" stop-color="#ffa43d"/></linearGradient>
+    <linearGradient id="bMint" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0%" stop-color="#7de8c5"/><stop offset="100%" stop-color="#2bb88a"/></linearGradient>
+    <linearGradient id="bCoral" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0%" stop-color="#ff9a85"/><stop offset="100%" stop-color="#ff6b52"/></linearGradient>
+    <filter id="sh" x="-4%" y="-6%" width="108%" height="118%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#2d4470" flood-opacity="0.10"/>
+    </filter>
+    <g id="planeArrow">
+      <path d="M-11 6 L13 0 L-11 -6 L-6 0 Z" fill="#ffffff" stroke="#202c49" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M-6 0 L13 0" stroke="#ff7158" stroke-width="1.8"/>
+    </g>
+    <g id="star2">
+      <path d="M0 -10Q1.4 -1.4 9 0Q1.4 1.4 0 10Q-1.4 1.4 -9 0Q-1.4 -1.4 0 -10Z" fill="#ffdb51" stroke="#202c49" stroke-width="1.8"/>
+    </g>
+    <style>
+      .h1 { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif; font-weight: 800; fill: #202c49; }
+      .h2 { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif; font-weight: 700; fill: #202c49; }
+      .p { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif; font-weight: 500; fill: #334569; }
+      .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-weight: 700; fill: #202c49; }
+      .w { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif; font-weight: 800; fill: #ffffff; }
+      .s { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif; font-weight: 600; fill: #586c8f; }
+    </style>
+  </defs>
+
+  <rect x="6" y="6" width="1108" height="588" rx="30" fill="url(#bgD)" stroke="#202c49" stroke-width="3.5"/>
+  <use href="#star2" transform="translate(88 46) scale(0.85)"/>
+  <use href="#star2" transform="translate(1035 46) scale(0.85)"/>
+  <use href="#star2" transform="translate(1068 552) scale(0.7)"/>
+
+  <!-- Banner -->
+  <g filter="url(#sh)">
+    <rect x="260" y="20" width="600" height="48" rx="24" fill="#ffffff" stroke="#202c49" stroke-width="3"/>
+    <text x="560" y="50" text-anchor="middle" font-size="18.5" class="h1">target-2.0 三层解耦决策与九级风控状态机</text>
+  </g>
+
+  <!-- ==================== COLUMN 1: LAYER 1 ==================== -->
+  <g filter="url(#sh)">
+    <rect x="34" y="88" width="310" height="332" rx="24" fill="#ffffff" stroke="#202c49" stroke-width="3"/>
+    <path d="M34 112 Q34 88 58 88 H320 Q344 88 344 112 V136 H34 Z" fill="#e6f2ff" stroke="#202c49" stroke-width="3"/>
+    <rect x="50" y="100" width="76" height="25" rx="12.5" fill="url(#bBlue)" stroke="#202c49" stroke-width="2"/>
+    <text x="88" y="117" text-anchor="middle" font-size="12" class="w">Layer 1</text>
+    <text x="136" y="118" font-size="15" class="h1">客观市场与板块观察</text>
+
+    <rect x="50" y="150" width="278" height="76" rx="14" fill="#f5faff" stroke="#7fb4f2" stroke-width="1.8"/>
+    <text x="64" y="172" font-size="13" class="h2">同日同组板块广度 (11 组)</text>
+    <text x="64" y="192" font-size="11.5" class="p">• 组内 r5 / r20 / 20日预测中位数</text>
+    <text x="64" y="210" font-size="11.5" class="p">• 上涨占比 ≥ 60% → 趋势延续 / 6阶段</text>
+
+    <rect x="50" y="236" width="278" height="80" rx="14" fill="#fffaf0" stroke="#f5b858" stroke-width="1.8"/>
+    <text x="64" y="258" font-size="13" class="h2">点时新闻与基金公告 (防泄露)</text>
+    <text x="64" y="278" font-size="11.5" class="p">• 72h 标题 + 7天公告 (published ≤ now)</text>
+    <text x="64" y="296" font-size="11.5" class="p">• FinBERT margin &lt; -0.5 升为风险线索</text>
+    <text x="64" y="311" font-size="10.5" class="s">正面新闻绝不触发买入</text>
+
+    <rect x="50" y="326" width="278" height="78" rx="14" fill="#eefcf5" stroke="#53c79e" stroke-width="1.8"/>
+    <text x="64" y="348" font-size="13" class="h2">60 日低位区与 6 阶段识别</text>
+    <text x="64" y="368" font-size="11.5" class="p">• 低位：60日分位 ≤ 35% 且回撤 ≤ -3%</text>
+    <text x="64" y="387" font-size="11.5" class="p">• 同步反推持仓保本净值 &amp; 目标参考净值</text>
+  </g>
+
+  <!-- Arrow C1 -> C2 -->
+  <path d="M348 254 H392" stroke="#3781ff" stroke-width="3" stroke-dasharray="6 6"/>
+  <use href="#planeArrow" transform="translate(394 254)"/>
+
+  <!-- ==================== COLUMN 2: LAYER 2 ==================== -->
+  <g filter="url(#sh)">
+    <rect x="408" y="88" width="316" height="332" rx="24" fill="#ffffff" stroke="#202c49" stroke-width="3"/>
+    <path d="M408 112 Q408 88 432 88 H700 Q724 88 724 112 V136 H408 Z" fill="#fff3d6" stroke="#202c49" stroke-width="3"/>
+    <rect x="424" y="100" width="76" height="25" rx="12.5" fill="url(#bGold)" stroke="#202c49" stroke-width="2"/>
+    <text x="462" y="117" text-anchor="middle" font-size="12" class="w">Layer 2</text>
+    <text x="510" y="118" font-size="15" class="h1">多模型门控与融合排序</text>
+
+    <rect x="424" y="150" width="284" height="82" rx="14" fill="#f5faff" stroke="#5b9bf2" stroke-width="1.8"/>
+    <text x="438" y="172" font-size="13" class="h2">Chronos-3 下行风险调整分</text>
+    <text x="438" y="193" font-size="12" class="m">s(n) = q50 / max(0.25, q50 - q10)</text>
+    <text x="438" y="214" font-size="11.5" class="p">覆盖 n ∈ {5, 20, 60} 净值日，池内转百分位</text>
+
+    <rect x="424" y="242" width="284" height="88" rx="14" fill="#fff2ef" stroke="#ff7c63" stroke-width="1.8"/>
+    <text x="438" y="264" font-size="13" class="h2">LambdaRank 双级样本外门控</text>
+    <text x="438" y="284" font-size="11.5" class="p">• 门禁1 (enabled): 截面≥40 &amp; IC &gt; 20日动量</text>
+    <text x="438" y="302" font-size="11.5" class="p">• 门禁2 (reversal): 低位≥16 &amp; 3/4折胜出</text>
+    <text x="438" y="319" font-size="10.5" class="s">未通过验证的模型严禁混入线上排序</text>
+
+    <rect x="424" y="340" width="284" height="64" rx="14" fill="#fffaf0" stroke="#f5b858" stroke-width="1.8"/>
+    <text x="438" y="362" font-size="13" class="h2">Borda 等权融合与同分打破</text>
+    <text x="438" y="383" font-size="11.5" class="p">百分位均值 × 100 → 风险线索少 → 净情绪高</text>
+  </g>
+
+  <!-- Arrow C2 -> C3 -->
+  <path d="M728 254 H772" stroke="#ffa43d" stroke-width="3" stroke-dasharray="6 6"/>
+  <use href="#planeArrow" transform="translate(774 254)"/>
+
+  <!-- ==================== COLUMN 3: LAYER 3 ==================== -->
+  <g filter="url(#sh)">
+    <rect x="788" y="88" width="298" height="332" rx="24" fill="#ffffff" stroke="#202c49" stroke-width="3"/>
+    <path d="M788 112 Q788 88 812 88 H1062 Q1086 88 1086 112 V136 H788 Z" fill="#e6faf2" stroke="#202c49" stroke-width="3"/>
+    <rect x="804" y="100" width="76" height="25" rx="12.5" fill="url(#bMint)" stroke="#202c49" stroke-width="2"/>
+    <text x="842" y="117" text-anchor="middle" font-size="12" class="w">Layer 3</text>
+    <text x="890" y="118" font-size="15" class="h1">个人约束与双路径准入</text>
+
+    <rect x="804" y="150" width="266" height="82" rx="14" fill="#fff2ef" stroke="#ff7c63" stroke-width="1.8"/>
+    <text x="818" y="172" font-size="13" class="h2">硬门禁初筛 (一票否决)</text>
+    <text x="818" y="192" font-size="11.5" class="p">• 境内开放 T+1 / 0申购费 / 费率完整</text>
+    <text x="818" y="211" font-size="11.5" class="p">• 扣20日赎回费后中位数&gt;0且不破压力线</text>
+
+    <rect x="804" y="242" width="266" height="82" rx="14" fill="#eefcf5" stroke="#31b88a" stroke-width="1.8"/>
+    <text x="818" y="264" font-size="13" class="h2">双路径入场额度</text>
+    <text x="818" y="284" font-size="11.5" class="p">• 趋势主路径：r5&gt;0 且 r20&gt;0 → 上限 100%</text>
+    <text x="818" y="303" font-size="11.5" class="p">• 低位试投：双门禁+前1/3+三期同正 → 25%</text>
+
+    <rect x="804" y="334" width="266" height="70" rx="14" fill="#f5faff" stroke="#5b9bf2" stroke-width="1.8"/>
+    <text x="818" y="356" font-size="13" class="h2">动态压力预算上限</text>
+    <text x="818" y="377" font-size="11.5" class="m">cap = min(free, space/(s+f_early))</text>
+    <text x="818" y="394" font-size="10.5" class="s">多基金按 (复核日, 创建序) 共享扣减</text>
+  </g>
+
+  <!-- Arrow Down to 9-Level Priority Strip -->
+  <path d="M937 424 V448" stroke="#2bb88a" stroke-width="3" stroke-dasharray="5 5"/>
+  <polygon points="931,446 937,458 943,446" fill="#2bb88a"/>
+
+  <!-- ==================== BOTTOM: 9-LEVEL PRIORITY STATE MACHINE ==================== -->
+  <g filter="url(#sh)">
+    <rect x="34" y="460" width="1052" height="114" rx="22" fill="#ffffff" stroke="#202c49" stroke-width="3"/>
+    <text x="56" y="486" font-size="14" class="h1">九级确定性优先级状态机（从左到右严格高优压低优，高危风控无条件拦截买入）</text>
+
+    <!-- 9 Action Badges -->
+    <g transform="translate(50, 500)">
+      <rect x="0" y="0" width="102" height="56" rx="14" fill="#e6faf2" stroke="#2bb88a" stroke-width="2.2"/>
+      <text x="51" y="23" text-anchor="middle" font-size="12" class="m">1. done</text>
+      <text x="51" y="42" text-anchor="middle" font-size="11" class="p">现金目标兑现</text>
+
+      <rect x="114" y="0" width="106" height="56" rx="14" fill="#ffe9e6" stroke="#ff5c47" stroke-width="2.2"/>
+      <text x="167" y="23" text-anchor="middle" font-size="12" class="m">2. exit</text>
+      <text x="167" y="42" text-anchor="middle" font-size="11" class="p">临期/触线清仓</text>
+
+      <rect x="232" y="0" width="102" height="56" rx="14" fill="#fff5d6" stroke="#f5a631" stroke-width="2.2"/>
+      <text x="283" y="23" text-anchor="middle" font-size="12" class="m">3. profit</text>
+      <text x="283" y="42" text-anchor="middle" font-size="11" class="p">扣费达标止盈</text>
+
+      <rect x="346" y="0" width="102" height="56" rx="14" fill="#fff0e3" stroke="#ff8a47" stroke-width="2.2"/>
+      <text x="397" y="23" text-anchor="middle" font-size="12" class="m">4. trim</text>
+      <text x="397" y="42" text-anchor="middle" font-size="11" class="p">超限FIFO减仓</text>
+
+      <rect x="460" y="0" width="102" height="56" rx="14" fill="#f0f4ff" stroke="#5b8ef2" stroke-width="2.2"/>
+      <text x="511" y="23" text-anchor="middle" font-size="12" class="m">5. settle</text>
+      <text x="511" y="42" text-anchor="middle" font-size="11" class="p">等确认/到账</text>
+
+      <rect x="574" y="0" width="102" height="56" rx="14" fill="#f2f4f8" stroke="#8c9bb8" stroke-width="2.2"/>
+      <text x="625" y="23" text-anchor="middle" font-size="12" class="m">6. stopped</text>
+      <text x="625" y="42" text-anchor="middle" font-size="11" class="p">定投已终止</text>
+
+      <rect x="688" y="0" width="102" height="56" rx="14" fill="#f5f0ff" stroke="#8f7bf2" stroke-width="2.2"/>
+      <text x="739" y="23" text-anchor="middle" font-size="12" class="m">7. pause</text>
+      <text x="739" y="42" text-anchor="middle" font-size="11" class="p">护栏/条件未过</text>
+
+      <rect x="802" y="0" width="102" height="56" rx="14" fill="#e8f5ff" stroke="#4da6f2" stroke-width="2.2"/>
+      <text x="853" y="23" text-anchor="middle" font-size="12" class="m">8. wait</text>
+      <text x="853" y="42" text-anchor="middle" font-size="11" class="p">等09:00-14:45</text>
+
+      <rect x="916" y="0" width="104" height="56" rx="14" fill="url(#bBlue)" stroke="#202c49" stroke-width="2.4"/>
+      <text x="968" y="23" text-anchor="middle" font-size="12" class="w">9. sip</text>
+      <text x="968" y="42" text-anchor="middle" font-size="11" class="w">复核定投/试投</text>
+
+      <!-- Tiny chevron connectors -->
+      <text x="108" y="33" text-anchor="middle" font-size="13" class="h2">›</text>
+      <text x="226" y="33" text-anchor="middle" font-size="13" class="h2">›</text>
+      <text x="340" y="33" text-anchor="middle" font-size="13" class="h2">›</text>
+      <text x="454" y="33" text-anchor="middle" font-size="13" class="h2">›</text>
+      <text x="568" y="33" text-anchor="middle" font-size="13" class="h2">›</text>
+      <text x="682" y="33" text-anchor="middle" font-size="13" class="h2">›</text>
+      <text x="796" y="33" text-anchor="middle" font-size="13" class="h2">›</text>
+      <text x="910" y="33" text-anchor="middle" font-size="13" class="h2">›</text>
+    </g>
+  </g>
+</svg>

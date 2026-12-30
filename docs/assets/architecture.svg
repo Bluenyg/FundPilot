@@ -1,0 +1,240 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 720" fill="none">
+  <defs>
+    <linearGradient id="bgSky" x1="0" y1="0" x2="1120" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f2f8ff"/>
+      <stop offset="55%" stop-color="#f9fbff"/>
+      <stop offset="100%" stop-color="#fff8ee"/>
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#79ddff"/>
+      <stop offset="100%" stop-color="#3781ff"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#ffda82"/>
+      <stop offset="100%" stop-color="#ffa43d"/>
+    </linearGradient>
+    <linearGradient id="coralGrad" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#ff9a85"/>
+      <stop offset="100%" stop-color="#ff6b52"/>
+    </linearGradient>
+    <linearGradient id="mintGrad" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#7de8c5"/>
+      <stop offset="100%" stop-color="#2bb88a"/>
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#b9a8ff"/>
+      <stop offset="100%" stop-color="#7762f2"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-4%" y="-6%" width="108%" height="118%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#3b5b96" flood-opacity="0.10"/>
+    </filter>
+    <g id="sparkle">
+      <path d="M0 -11Q1.5 -1.5 10 0Q1.5 1.5 0 11Q-1.5 1.5 -10 0Q-1.5 -1.5 0 -11Z" fill="#ffdb51" stroke="#202c49" stroke-width="2"/>
+    </g>
+    <g id="cloud">
+      <path fill="#ffffff" stroke="#d5e6fb" stroke-width="2" d="M0 0q0 -16 19 -15q6 -32 37 -18q12 6 12 20q18 -5 22 13Z"/>
+    </g>
+    <g id="miniPlane">
+      <path d="M-12 7 L14 0 L-12 -7 L-7 0 Z" fill="#ffffff" stroke="#202c49" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M-7 0 L14 0" stroke="#3781ff" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+    <style>
+      .t-title { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, -apple-system, sans-serif; font-weight: 800; fill: #202c49; }
+      .t-sub { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, -apple-system, sans-serif; font-weight: 600; fill: #4a5d80; }
+      .t-body { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, -apple-system, sans-serif; font-weight: 500; fill: #334569; }
+      .t-code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-weight: 700; fill: #202c49; }
+      .t-white { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, -apple-system, sans-serif; font-weight: 800; fill: #ffffff; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="6" y="6" width="1108" height="708" rx="30" fill="url(#bgSky)" stroke="#202c49" stroke-width="3.5"/>
+
+  <!-- Background Clouds & Sparkles -->
+  <use href="#cloud" transform="translate(36 62) scale(0.95)"/>
+  <use href="#cloud" transform="translate(970 58) scale(0.85)"/>
+  <use href="#cloud" transform="translate(990 660) scale(0.9)"/>
+  <use href="#cloud" transform="translate(24 670) scale(0.8)"/>
+  <use href="#sparkle" transform="translate(155 44) scale(0.8)"/>
+  <use href="#sparkle" transform="translate(946 42) scale(0.9)"/>
+  <use href="#sparkle" transform="translate(1070 358) scale(0.75)"/>
+  <use href="#sparkle" transform="translate(46 392) scale(0.7)"/>
+
+  <!-- Header Banner -->
+  <g filter="url(#cardShadow)">
+    <rect x="280" y="22" width="560" height="52" rx="26" fill="#ffffff" stroke="#202c49" stroke-width="3"/>
+    <rect x="292" y="31" width="106" height="34" rx="17" fill="url(#blueGrad)" stroke="#202c49" stroke-width="2.2"/>
+    <text x="345" y="53" text-anchor="middle" font-size="14" class="t-white">target-2.0</text>
+    <text x="612" y="54" text-anchor="middle" font-size="20" class="t-title">FundPilot · 系统全景架构图</text>
+  </g>
+
+  <!-- ==================== ROW 1: DATA & OFFLINE AI ==================== -->
+  <!-- Card 1: Data Acquisition & Storage -->
+  <g filter="url(#cardShadow)">
+    <rect x="40" y="96" width="470" height="178" rx="24" fill="#ffffff" stroke="#202c49" stroke-width="3"/>
+    <path d="M40 120 Q40 96 64 96 H486 Q510 96 510 120 V142 H40 Z" fill="#e6f2ff" stroke="#202c49" stroke-width="3"/>
+    <!-- Cute Radar Icon -->
+    <circle cx="72" cy="119" r="14" fill="url(#blueGrad)" stroke="#202c49" stroke-width="2.2"/>
+    <path d="M72 119 L81 111" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="72" cy="119" r="3" fill="#ffdb51"/>
+    <text x="96" y="125" font-size="16" class="t-title">1. 公开数据采集与本地仓储</text>
+    <text x="492" y="124" text-anchor="end" font-size="12" class="t-code">ops/feeds.py</text>
+
+    <!-- Inner pills -->
+    <rect x="58" y="156" width="210" height="102" rx="16" fill="#f5faff" stroke="#7fb4f2" stroke-width="2"/>
+    <text x="72" y="179" font-size="13.5" class="t-title">定时公开披露抓取</text>
+    <text x="72" y="201" font-size="12" class="t-body">• 80 只基金净值与日涨跌幅</text>
+    <text x="72" y="220" font-size="12" class="t-body">• 交易条款 / 赎回费分档 / 公告</text>
+    <text x="72" y="239" font-size="12" class="t-body">• 近 72h 财经标题 + 哈希归档</text>
+
+    <!-- Arrow inside card 1 -->
+    <path d="M272 207 H295" stroke="#3781ff" stroke-width="2.5" stroke-dasharray="4 4" stroke-linecap="round"/>
+    <polygon points="295,202 305,207 295,212" fill="#3781ff"/>
+
+    <!-- Cute SQLite/Parquet Vault -->
+    <rect x="308" y="156" width="184" height="102" rx="16" fill="#fffaf0" stroke="#f5b858" stroke-width="2"/>
+    <ellipse cx="332" cy="175" rx="12" ry="5" fill="#ffdb4f" stroke="#202c49" stroke-width="1.8"/>
+    <path d="M320 175 v14 c0 3 5.4 5 12 5 s12 -2 12 -5 v-14" fill="#ffcb31" stroke="#202c49" stroke-width="1.8"/>
+    <text x="352" y="180" font-size="13" class="t-code">live.sqlite3</text>
+    <text x="320" y="211" font-size="11.5" class="t-body">WAL：fund / navs / news</text>
+    <text x="320" y="229" font-size="11.5" class="t-body">monitors / journal / briefs</text>
+    <text x="320" y="247" font-size="11.5" class="t-sub">+ Parquet 快照 &amp; 审计表</text>
+  </g>
+
+  <!-- Flight Path Arrow: Card 1 -> Card 2 -->
+  <path d="M514 185 H592" stroke="#3781ff" stroke-width="3" stroke-dasharray="7 7" stroke-linecap="round"/>
+  <use href="#miniPlane" transform="translate(596 185)"/>
+
+  <!-- Card 2: Offline AI Weather Station -->
+  <g filter="url(#cardShadow)">
+    <rect x="612" y="96" width="468" height="178" rx="24" fill="#ffffff" stroke="#202c49" stroke-width="3"/>
+    <path d="M612 120 Q612 96 636 96 H1056 Q1080 96 1080 120 V142 H612 Z" fill="#fff3d6" stroke="#202c49" stroke-width="3"/>
+    <!-- Cute Crystal/Spark Icon -->
+    <circle cx="644" cy="119" r="14" fill="url(#goldGrad)" stroke="#202c49" stroke-width="2.2"/>
+    <path d="M644 111 L646 117 L652 119 L646 121 L644 127 L642 121 L636 119 L642 117 Z" fill="#ffffff"/>
+    <text x="668" y="125" font-size="16" class="t-title">2. 离线 AI 推理与样本外验证</text>
+    <text x="1062" y="124" text-anchor="end" font-size="12" class="t-code">research/</text>
+
+    <!-- 4 Model Chips -->
+    <rect x="630" y="154" width="208" height="44" rx="12" fill="#f0f7ff" stroke="#4d8df6" stroke-width="2"/>
+    <text x="642" y="173" font-size="12.5" class="t-title">Chronos-3 Base</text>
+    <text x="642" y="190" font-size="11" class="t-body">256日收益 → 5/20/60日分位数</text>
+
+    <rect x="852" y="154" width="210" height="44" rx="12" fill="#eefcf5" stroke="#31b88a" stroke-width="2"/>
+    <text x="864" y="173" font-size="12.5" class="t-title">LightGBM LambdaRank</text>
+    <text x="864" y="190" font-size="11" class="t-body">41维截面排序 · 4折净化滚动门控</text>
+
+    <rect x="630" y="206" width="208" height="44" rx="12" fill="#fff2ef" stroke="#ff7c63" stroke-width="2"/>
+    <text x="642" y="225" font-size="12.5" class="t-title">中文 FinBERT</text>
+    <text x="642" y="242" font-size="11" class="t-body">72h 财经标题情绪 margin 打分</text>
+
+    <rect x="852" y="206" width="210" height="44" rx="12" fill="#f5f1ff" stroke="#8571f2" stroke-width="2"/>
+    <text x="864" y="225" font-size="12.5" class="t-title">Logit + TabICLv2 + 前瞻</text>
+    <text x="864" y="242" font-size="11" class="t-body">同组方向 · 90日触线 · 20期前瞻</text>
+  </g>
+
+  <!-- Flight Arrows Down to Row 2 -->
+  <path d="M275 278 V306" stroke="#3781ff" stroke-width="3" stroke-dasharray="6 6" stroke-linecap="round"/>
+  <path d="M846 278 V306" stroke="#ffa43d" stroke-width="3" stroke-dasharray="6 6" stroke-linecap="round"/>
+  <polygon points="840,305 846,317 852,305" fill="#ffa43d"/>
+  <polygon points="269,305 275,317 281,305" fill="#3781ff"/>
+
+  <!-- ==================== ROW 2: THREE-LAYER DECISION COCKPIT ==================== -->
+  <g filter="url(#cardShadow)">
+    <rect x="40" y="318" width="1040" height="196" rx="28" fill="#ffffff" stroke="#202c49" stroke-width="3.2"/>
+    <path d="M40 346 Q40 318 68 318 H1052 Q1080 318 1080 346 V362 H40 Z" fill="#fff0eb" stroke="#202c49" stroke-width="3.2"/>
+    <!-- Cute Pilot Goggles Icon -->
+    <rect x="64" y="328" width="22" height="16" rx="7" fill="url(#blueGrad)" stroke="#202c49" stroke-width="2"/>
+    <rect x="90" y="328" width="22" height="16" rx="7" fill="url(#blueGrad)" stroke="#202c49" stroke-width="2"/>
+    <line x1="86" y1="336" x2="90" y2="336" stroke="#202c49" stroke-width="2.5"/>
+    <text x="124" y="346" font-size="16.5" class="t-title">3. target-2.0 三层解耦决策与多基金协调驾驶舱</text>
+    <text x="1058" y="345" text-anchor="end" font-size="12" class="t-code">backend/outlook · opportunity · decision · schedules</text>
+
+    <!-- Layer 1 Pod -->
+    <rect x="62" y="378" width="304" height="118" rx="18" fill="#f2f8ff" stroke="#3781ff" stroke-width="2.4"/>
+    <rect x="76" y="389" width="76" height="24" rx="12" fill="url(#blueGrad)" stroke="#202c49" stroke-width="1.8"/>
+    <text x="114" y="405" text-anchor="middle" font-size="11.5" class="t-white">Layer 1</text>
+    <text x="162" y="406" font-size="14" class="t-title">市场与板块观察</text>
+    <text x="78" y="432" font-size="12" class="t-body">• 11 板块组同日广度与 6 类阶段</text>
+    <text x="78" y="452" font-size="12" class="t-body">• 点时新闻/公告匹配（防未来泄露）</text>
+    <text x="78" y="472" font-size="12" class="t-body">• 60 日低位区识别 &amp; 保本/目标净值</text>
+    <text x="78" y="488" font-size="11" class="t-sub">完全独立于个人账户余额与交易限制</text>
+
+    <!-- Arrow L1 -> L2 -->
+    <path d="M370 437 H398" stroke="#202c49" stroke-width="2.5" stroke-dasharray="5 5"/>
+    <use href="#miniPlane" transform="translate(402 437) scale(0.85)"/>
+
+    <!-- Layer 2 Pod -->
+    <rect x="416" y="378" width="304" height="118" rx="18" fill="#fffaf0" stroke="#ffa43d" stroke-width="2.4"/>
+    <rect x="430" y="389" width="76" height="24" rx="12" fill="url(#goldGrad)" stroke="#202c49" stroke-width="1.8"/>
+    <text x="468" y="405" text-anchor="middle" font-size="11.5" class="t-white">Layer 2</text>
+    <text x="516" y="406" font-size="14" class="t-title">门控校验与排名融合</text>
+    <text x="432" y="432" font-size="12" class="t-body">• Chronos 5/20/60 下行风险调整分</text>
+    <text x="432" y="452" font-size="12" class="t-body">• 样本外通过才启用 LambdaRank</text>
+    <text x="432" y="472" font-size="12" class="t-body">• 多尺度 Borda 百分位等权融合</text>
+    <text x="432" y="488" font-size="11" class="t-sub">同分打破：风险新闻数 → FinBERT 情绪</text>
+
+    <!-- Arrow L2 -> L3 -->
+    <path d="M724 437 H752" stroke="#202c49" stroke-width="2.5" stroke-dasharray="5 5"/>
+    <use href="#miniPlane" transform="translate(756 437) scale(0.85)"/>
+
+    <!-- Layer 3 Pod -->
+    <rect x="770" y="378" width="288" height="118" rx="18" fill="#eefcf5" stroke="#2bb88a" stroke-width="2.4"/>
+    <rect x="784" y="389" width="76" height="24" rx="12" fill="url(#mintGrad)" stroke="#202c49" stroke-width="1.8"/>
+    <text x="822" y="405" text-anchor="middle" font-size="11.5" class="t-white">Layer 3</text>
+    <text x="870" y="406" font-size="14" class="t-title">账户风控与动作执行</text>
+    <text x="786" y="432" font-size="12" class="t-body">• 条款/费率/公告硬门禁 + 压力预算</text>
+    <text x="786" y="452" font-size="12" class="t-body">• 趋势主路径(1×) / 低位试投(1/4×)</text>
+    <text x="786" y="472" font-size="12" class="t-body">• 9 级优先级状态机 + FIFO 减仓</text>
+    <text x="786" y="488" font-size="11" class="t-sub">多定投共享现金与风险预算序贯分配</text>
+  </g>
+
+  <!-- Arrows Down to Row 3 -->
+  <path d="M275 516 V542" stroke="#7762f2" stroke-width="3" stroke-dasharray="6 6"/>
+  <polygon points="269,540 275,552 281,540" fill="#7762f2"/>
+  <path d="M770 516 V542" stroke="#2bb88a" stroke-width="3" stroke-dasharray="6 6"/>
+  <polygon points="764,540 770,552 776,540" fill="#2bb88a"/>
+
+  <!-- ==================== ROW 3: BACKTEST & WEB COCKPIT ==================== -->
+  <!-- Card 4: Historical Backtest -->
+  <g filter="url(#cardShadow)">
+    <rect x="40" y="554" width="440" height="118" rx="22" fill="#ffffff" stroke="#202c49" stroke-width="3"/>
+    <path d="M40 576 Q40 554 62 554 H458 Q480 554 480 576 V594 H40 Z" fill="#f1edff" stroke="#202c49" stroke-width="3"/>
+    <circle cx="68" cy="574" r="11" fill="url(#purpleGrad)" stroke="#202c49" stroke-width="2"/>
+    <path d="M68 568 V574 L73 577" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+    <text x="90" y="579" font-size="15" class="t-title">4. 历史回测引擎与基准实验</text>
+    <text x="464" y="578" text-anchor="end" font-size="11.5" class="t-code">engine.py · benchmark.py</text>
+    <text x="58" y="617" font-size="12" class="t-body">• DuckDB 读取 Parquet 快照，同起点回放 4 策略（现金/一次/分批/趋势）</text>
+    <text x="58" y="637" font-size="12" class="t-body">• 严格 T+1 确认、T+3 到账、FIFO 短期费率、触线退出与追踪止盈</text>
+    <text x="58" y="657" font-size="12" class="t-body">• 固定 90 天滚动折外评估（36+6+6+6 月）+ 2000 次分块 Bootstrap</text>
+  </g>
+
+  <!-- Arrow Backtest -> Web -->
+  <path d="M484 613 H522" stroke="#7762f2" stroke-width="2.5" stroke-dasharray="5 5"/>
+  <polygon points="520,608 530,613 520,618" fill="#7762f2"/>
+
+  <!-- Card 5: Web API & React UI -->
+  <g filter="url(#cardShadow)">
+    <rect x="532" y="554" width="548" height="118" rx="22" fill="#ffffff" stroke="#202c49" stroke-width="3"/>
+    <path d="M532 576 Q532 554 554 554 H1058 Q1080 554 1080 576 V594 H532 Z" fill="#e6f2ff" stroke="#202c49" stroke-width="3"/>
+    <circle cx="560" cy="574" r="11" fill="url(#coralGrad)" stroke="#202c49" stroke-width="2"/>
+    <path d="M555 574 L566 570 L562 579 L560 575 Z" fill="#ffffff"/>
+    <text x="582" y="579" font-size="15" class="t-title">5. FastAPI 服务与 React 18 驾驶舱</text>
+    <text x="1064" y="578" text-anchor="end" font-size="11.5" class="t-code">main.py · frontend/src</text>
+    <text x="550" y="617" font-size="12" class="t-body">• 单进程 Uvicorn (127.0.0.1:18670) · Scrypt 会话 · 幂等键 · revision 乐观锁</text>
+    <text x="550" y="637" font-size="12" class="t-body">• esbuild 打包内联单 HTML + ETag/GZip + 严格 CSP，一条隧道秒开</text>
+    <!-- 7 UI view tags -->
+    <g transform="translate(550, 646)">
+      <rect x="0" y="0" width="66" height="19" rx="9" fill="#e8f4ff" stroke="#5b9bf2" stroke-width="1.3"/><text x="33" y="13.5" text-anchor="middle" font-size="10.5" class="t-title">每日监控</text>
+      <rect x="72" y="0" width="66" height="19" rx="9" fill="#fff3d6" stroke="#f5a631" stroke-width="1.3"/><text x="105" y="13.5" text-anchor="middle" font-size="10.5" class="t-title">基金雷达</text>
+      <rect x="144" y="0" width="66" height="19" rx="9" fill="#fff0eb" stroke="#ff7c63" stroke-width="1.3"/><text x="177" y="13.5" text-anchor="middle" font-size="10.5" class="t-title">消息中心</text>
+      <rect x="216" y="0" width="66" height="19" rx="9" fill="#eefcf5" stroke="#31b88a" stroke-width="1.3"/><text x="249" y="13.5" text-anchor="middle" font-size="10.5" class="t-title">历史回测</text>
+      <rect x="288" y="0" width="66" height="19" rx="9" fill="#f3f0ff" stroke="#8571f2" stroke-width="1.3"/><text x="321" y="13.5" text-anchor="middle" font-size="10.5" class="t-title">方案比较</text>
+      <rect x="360" y="0" width="66" height="19" rx="9" fill="#e8f4ff" stroke="#5b9bf2" stroke-width="1.3"/><text x="393" y="13.5" text-anchor="middle" font-size="10.5" class="t-title">复盘账本</text>
+      <rect x="432" y="0" width="66" height="19" rx="9" fill="#fff3d6" stroke="#f5a631" stroke-width="1.3"/><text x="465" y="13.5" text-anchor="middle" font-size="10.5" class="t-title">模型实验</text>
+    </g>
+  </g>
+
+  <!-- Footer Pill -->
+  <text x="560" y="700" text-anchor="middle" font-size="12" class="t-sub">纯本地离线推理 · 不接入券商与自动下单 · 所有 ML 信号必须通过严格时间外门控后方可参与排序或小额试投</text>
+</svg>
